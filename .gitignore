@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+.venv/
+venv/
+
+# Logs & debug files
+*.log
+action_log.json
+pipeline.log
+pipline.log
+last_generated_code.py
+
+# Uploads & outputs (these should NOT go to git)
+upload/
+output/
+
+# Temporary folders
+tmp/
+temp/
+*.tmp
+
+# Reports
+*.pdf
+
+# OS generated junk
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
